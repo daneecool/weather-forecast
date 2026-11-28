@@ -1,16 +1,1 @@
-[
-  {
-    "time": "2026-11-28 21:00:00",
-    "temp": 11.56,
-    "temp_max": 11.56,
-    "temp_min": 11.52,
-    "humidity": 59,
-    "feels_like": 10.31,
-    "pressure": 1006,
-    "weather_main": "Rain",
-    "weather_description": "light rain",
-    "weather_icon": "10n",
-    "rain_mm": 0.4,
-    "snow_mm": 0
-  }
-]
+[]
