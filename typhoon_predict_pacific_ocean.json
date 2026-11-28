@@ -1,20 +1,5 @@
 [
   {
-    "time": "2026-11-28 15:00:00",
-    "wind_speed": 18.86,
-    "wind_gust": 25.22,
-    "pressure": 1005,
-    "lat": 35.0,
-    "lon": 150.0,
-    "region": "Pacific Ocean",
-    "in_japan": true,
-    "temp": 22.41,
-    "humidity": 88,
-    "weather_main": "Rain",
-    "weather_description": "moderate rain",
-    "rain_mm": 3.75
-  },
-  {
     "time": "2026-11-29 00:00:00",
     "wind_speed": 20.21,
     "wind_gust": 27.3,
@@ -28,21 +13,6 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 1.25
-  },
-  {
-    "time": "2026-11-28 15:00:00",
-    "wind_speed": 21.01,
-    "wind_gust": 29.92,
-    "pressure": 999,
-    "lat": 40.0,
-    "lon": 155.0,
-    "region": "Pacific Ocean",
-    "in_japan": false,
-    "temp": 17.67,
-    "humidity": 92,
-    "weather_main": "Rain",
-    "weather_description": "light rain",
-    "rain_mm": 1.75
   },
   {
     "time": "2026-11-29 00:00:00",
@@ -163,5 +133,20 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.19
+  },
+  {
+    "time": "2026-12-03 15:00:00",
+    "wind_speed": 21.05,
+    "wind_gust": 27.4,
+    "pressure": 1001,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 16.07,
+    "humidity": 83,
+    "weather_main": "Rain",
+    "weather_description": "heavy intensity rain",
+    "rain_mm": 13.63
   }
 ]
