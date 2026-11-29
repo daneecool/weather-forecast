@@ -1,14 +1,14 @@
 {
-  "time": "2026-11-29 19:58:45",
+  "time": "2026-11-29 20:30:46",
   "temp": 6.98,
   "temp_max": 6.98,
   "temp_min": 6.66,
   "humidity": 53,
-  "feels_like": 5.19,
-  "pressure": 1025,
+  "feels_like": 6.16,
+  "pressure": 1026,
   "weather_main": "Clouds",
-  "weather_description": "broken clouds",
-  "weather_icon": "04n",
+  "weather_description": "scattered clouds",
+  "weather_icon": "03n",
   "rain_1h_mm": 0,
   "snow_1h_mm": 0
 }
