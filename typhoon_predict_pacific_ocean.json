@@ -1,20 +1,5 @@
 [
   {
-    "time": "2026-11-29 03:00:00",
-    "wind_speed": 19.85,
-    "wind_gust": 26.41,
-    "pressure": 993,
-    "lat": 40.0,
-    "lon": 155.0,
-    "region": "Pacific Ocean",
-    "in_japan": false,
-    "temp": 13.75,
-    "humidity": 81,
-    "weather_main": "Rain",
-    "weather_description": "moderate rain",
-    "rain_mm": 6.5
-  },
-  {
     "time": "2026-11-29 06:00:00",
     "wind_speed": 16.62,
     "wind_gust": 20.12,
