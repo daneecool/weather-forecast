@@ -1,30 +1,15 @@
 [
   {
-    "time": "2026-11-29 06:00:00",
-    "wind_speed": 16.62,
-    "wind_gust": 20.12,
-    "pressure": 994,
-    "lat": 40.0,
-    "lon": 155.0,
-    "region": "Pacific Ocean",
-    "in_japan": false,
-    "temp": 13.43,
-    "humidity": 77,
-    "weather_main": "Rain",
-    "weather_description": "light rain",
-    "rain_mm": 0.38
-  },
-  {
     "time": "2026-11-29 12:00:00",
     "wind_speed": 19.09,
     "wind_gust": 22.21,
-    "pressure": 1006,
+    "pressure": 1003,
     "lat": 40.0,
     "lon": 155.0,
     "region": "Pacific Ocean",
     "in_japan": false,
-    "temp": 11.16,
-    "humidity": 56,
+    "temp": 11.7,
+    "humidity": 60,
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.31
