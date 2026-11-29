@@ -8,11 +8,26 @@
     "lon": 155.0,
     "region": "Pacific Ocean",
     "in_japan": false,
-    "temp": 15.8,
-    "humidity": 88,
+    "temp": 13.75,
+    "humidity": 81,
     "weather_main": "Rain",
     "weather_description": "moderate rain",
     "rain_mm": 6.5
+  },
+  {
+    "time": "2026-11-29 06:00:00",
+    "wind_speed": 16.62,
+    "wind_gust": 20.12,
+    "pressure": 994,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 13.43,
+    "humidity": 77,
+    "weather_main": "Rain",
+    "weather_description": "light rain",
+    "rain_mm": 0.38
   },
   {
     "time": "2026-11-29 12:00:00",
