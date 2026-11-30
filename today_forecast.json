@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-11-30 21:00:00",
-    "temp": 8.13,
-    "temp_max": 8.13,
-    "temp_min": 6.42,
-    "humidity": 67,
-    "feels_like": 5.3,
+    "temp": 8.81,
+    "temp_max": 8.81,
+    "temp_min": 6.46,
+    "humidity": 64,
+    "feels_like": 6.15,
     "pressure": 1021,
     "weather_main": "Clouds",
     "weather_description": "few clouds",
