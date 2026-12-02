@@ -1,11 +1,11 @@
 {
-  "time": "2026-12-02 09:40:25",
+  "time": "2026-12-02 10:04:22",
   "temp": 15.41,
   "temp_max": 16.21,
   "temp_min": 14.98,
   "humidity": 74,
   "feels_like": 14.94,
-  "pressure": 1029,
+  "pressure": 1028,
   "weather_main": "Clouds",
   "weather_description": "broken clouds",
   "weather_icon": "04n",
