@@ -1,30 +1,53 @@
 {
-  "EventID": "20261203045734",
-  "Serial": 4,
-  "AnnouncedTime": "2026/12/03 04:58:14",
-  "OriginTime": "2026/12/03 04:57:26",
-  "Hypocenter": "岩手県沖",
-  "Latitude": 39.6,
-  "Longitude": 142.1,
-  "Magunitude": 3.9,
-  "Depth": 60,
-  "MaxIntensity": "2",
-  "isSea": true,
+  "EventID": "20261203130150",
+  "Serial": 7,
+  "AnnouncedTime": "2026/12/03 13:02:40",
+  "OriginTime": "2026/12/03 13:01:48",
+  "Hypocenter": "熊本県熊本地方",
+  "Latitude": 32.5,
+  "Longitude": 130.6,
+  "Magunitude": 4.4,
+  "Depth": 10,
+  "MaxIntensity": "4",
+  "isSea": false,
   "isTraining": false,
   "isAssumption": false,
   "isWarn": false,
   "isFinal": true,
   "isCancel": false,
-  "OriginalText": "37 03 00 261203045814 C11 261203045726 ND20261203045734 NCN904 JD////////////// JN/// 286 N396 E1421 060 39 02 RK442/9 RT10/// RC00/// 9999=",
+  "OriginalText": "37 03 00 261203130240 C11 261203130148 ND20261203130150 NCN907 JD////////////// JN/// 741 N325 E1306 010 44 04 RK44559 RT00/// RC00/// EBI 741 S0404 ////// 01 9999=",
   "Pond": "0",
   "Epicenter": "IPF 法（5 点以上）",
   "DepthAccuracy": "IPF 法（5 点以上）",
-  "MagnitudeAccuracy": "速度マグニチュード",
+  "MagnitudeAccuracy": "全点全相",
   "String": "ほとんど変化なし",
   "Reason": "変化なし",
-  "WarnArea": [],
+  "WarnArea": [
+    {
+      "Chiiki": "熊本県熊本",
+      "Shindo1": "4",
+      "Shindo2": "4",
+      "Time": "//////",
+      "Type": "予報",
+      "Arrive": "既に到達と予測"
+    }
+  ],
   "RecentList": {
     "No1": {
+      "Title": "震源・震度情報",
+      "EventID": "20261203130150",
+      "time": "2026/12/03 13:01",
+      "time_full": "2026/12/03 13:01:00",
+      "location": "熊本県熊本地方",
+      "magnitude": "4.5",
+      "max_lpgm": "",
+      "depth": "10km",
+      "latitude": "32.5",
+      "longitude": "130.6",
+      "info": "この地震による津波の心配はありません。",
+      "intensity": "4"
+    },
+    "No2": {
       "Title": "震源・震度情報",
       "EventID": "20261203045734",
       "time": "2026/12/03 04:57",
@@ -38,7 +61,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No2": {
+    "No3": {
       "Title": "震源・震度情報",
       "EventID": "20261203043419",
       "time": "2026/12/03 04:34",
@@ -52,7 +75,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No3": {
+    "No4": {
       "Title": "震源・震度情報",
       "EventID": "20261203041910",
       "time": "2026/12/03 04:19",
@@ -66,7 +89,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No4": {
+    "No5": {
       "Title": "震源・震度情報",
       "EventID": "20261203000057",
       "time": "2026/12/03 00:00",
@@ -80,7 +103,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No5": {
+    "No6": {
       "Title": "震源・震度情報",
       "EventID": "20261202030627",
       "time": "2026/12/02 03:06",
@@ -94,7 +117,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No6": {
+    "No7": {
       "Title": "震源・震度情報",
       "EventID": "20261201215303",
       "time": "2026/12/01 21:52",
@@ -108,7 +131,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No7": {
+    "No8": {
       "Title": "震源・震度情報",
       "EventID": "20261201085255",
       "time": "2026/12/01 08:52",
@@ -122,7 +145,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No8": {
+    "No9": {
       "Title": "震源・震度情報",
       "EventID": "20261201055948",
       "time": "2026/12/01 05:59",
@@ -136,7 +159,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "3"
     },
-    "No9": {
+    "No10": {
       "Title": "震源・震度情報",
       "EventID": "20261130191054",
       "time": "2026/11/30 19:10",
@@ -147,20 +170,6 @@
       "depth": "10km",
       "latitude": "36.8",
       "longitude": "140.6",
-      "info": "この地震による津波の心配はありません。",
-      "intensity": "2"
-    },
-    "No10": {
-      "Title": "震源・震度情報",
-      "EventID": "20261130135318",
-      "time": "2026/11/30 13:53",
-      "time_full": "2026/11/30 13:53:00",
-      "location": "奄美大島近海",
-      "magnitude": "3.8",
-      "max_lpgm": "",
-      "depth": "40km",
-      "latitude": "28.1",
-      "longitude": "129.0",
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     }
