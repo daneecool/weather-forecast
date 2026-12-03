@@ -3,7 +3,7 @@
     "time": "2026-12-03 09:00:00",
     "temp": 18.98,
     "temp_max": 18.98,
-    "temp_min": 17.68,
+    "temp_min": 18.01,
     "humidity": 73,
     "feels_like": 18.84,
     "pressure": 1011,
@@ -13,10 +13,10 @@
     "time": "2026-12-03 12:00:00",
     "temp": 19.08,
     "temp_max": 19.08,
-    "temp_min": 18.8,
-    "humidity": 81,
-    "feels_like": 19.16,
-    "pressure": 1008,
+    "temp_min": 18.88,
+    "humidity": 78,
+    "feels_like": 19.08,
+    "pressure": 1009,
     "rain_mm": 0
   },
   {
