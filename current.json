@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-03 15:39:26",
-  "temp": 15.62,
+  "time": "2026-12-03 16:00:12",
+  "temp": 15.6,
   "temp_max": 16.21,
   "temp_min": 13.58,
-  "humidity": 67,
-  "feels_like": 14.99,
+  "humidity": 61,
+  "feels_like": 14.81,
   "pressure": 1010,
-  "weather_main": "Clouds",
-  "weather_description": "few clouds",
-  "weather_icon": "02n",
-  "rain_1h_mm": 0,
+  "weather_main": "Rain",
+  "weather_description": "moderate rain",
+  "weather_icon": "10n",
+  "rain_1h_mm": 3.16,
   "snow_1h_mm": 0
 }
