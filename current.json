@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-04 20:29:52",
+  "time": "2026-12-04 21:06:13",
   "temp": 10.98,
   "temp_max": 10.98,
   "temp_min": 10.55,
-  "humidity": 71,
-  "feels_like": 9.99,
+  "humidity": 76,
+  "feels_like": 10.12,
   "pressure": 1016,
   "weather_main": "Clear",
   "weather_description": "clear sky",
