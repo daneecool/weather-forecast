@@ -9,34 +9,34 @@
         "aqi": 2
       },
       "components": {
-        "co": 149.25,
+        "co": 151.09,
         "no": 0,
-        "no2": 1.86,
-        "o3": 93.38,
-        "so2": 0.93,
-        "pm2_5": 7.13,
-        "pm10": 12.94,
+        "no2": 2.15,
+        "o3": 89.33,
+        "so2": 0.99,
+        "pm2_5": 6.95,
+        "pm10": 11.7,
         "nh3": 0
       },
-      "dt": 1796544495
+      "dt": 1796545989
     }
   ],
   "warnings": [
     {
       "type": "co",
-      "value": 149.25,
+      "value": 151.09,
       "unit": "μg/m³",
       "level": "Good"
     },
     {
       "type": "pm2_5",
-      "value": 7.13,
+      "value": 6.95,
       "unit": "μg/m³",
       "level": "Good"
     },
     {
       "type": "pm10",
-      "value": 12.94,
+      "value": 11.7,
       "unit": "μg/m³",
       "level": "Good"
     }
