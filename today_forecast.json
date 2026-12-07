@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-07 18:00:00",
-    "temp": 12.21,
-    "temp_max": 12.21,
-    "temp_min": 11.37,
+    "temp": 12.2,
+    "temp_max": 12.2,
+    "temp_min": 11.35,
     "humidity": 92,
-    "feels_like": 11.89,
+    "feels_like": 11.88,
     "pressure": 1010,
     "weather_main": "Rain",
     "weather_description": "heavy intensity rain",
