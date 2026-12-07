@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-07 07:09:35",
-  "temp": 12.79,
+  "time": "2026-12-07 07:35:53",
+  "temp": 12.81,
   "temp_max": 13.58,
-  "temp_min": 12.54,
+  "temp_min": 12.14,
   "humidity": 96,
-  "feels_like": 12.63,
+  "feels_like": 12.65,
   "pressure": 1018,
   "weather_main": "Drizzle, Mist",
   "weather_description": "light intensity drizzle, mist",
-  "weather_icon": "09d, 50d",
+  "weather_icon": "09n, 50n",
   "rain_1h_mm": 0,
   "snow_1h_mm": 0
 }
