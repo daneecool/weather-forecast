@@ -7,9 +7,9 @@
     "humidity": 92,
     "feels_like": 12.35,
     "pressure": 1005,
-    "weather_main": "Clouds",
-    "weather_description": "broken clouds",
-    "weather_icon": "04n",
+    "weather_main": "Rain",
+    "weather_description": "heavy intensity rain",
+    "weather_icon": "10n",
     "rain_mm": 0,
     "snow_mm": 0
   }
