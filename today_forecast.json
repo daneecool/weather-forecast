@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-08 21:00:00",
-    "temp": 12.94,
+    "temp": 12.79,
     "temp_max": 13.52,
-    "temp_min": 12.94,
+    "temp_min": 12.79,
     "humidity": 85,
-    "feels_like": 12.51,
+    "feels_like": 12.34,
     "pressure": 1013,
     "weather_main": "Rain",
     "weather_description": "moderate rain",
