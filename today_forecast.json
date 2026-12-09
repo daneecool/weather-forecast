@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-09 21:00:00",
-    "temp": 9.95,
+    "temp": 9.85,
     "temp_max": 10.24,
-    "temp_min": 9.95,
+    "temp_min": 9.85,
     "humidity": 83,
-    "feels_like": 6.54,
+    "feels_like": 6.41,
     "pressure": 1021,
     "weather_main": "Rain",
     "weather_description": "light rain",
