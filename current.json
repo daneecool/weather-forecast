@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-09 16:00:58",
+  "time": "2026-12-09 16:34:51",
   "temp": 9.96,
   "temp_max": 10.66,
   "temp_min": 9.21,
   "humidity": 85,
-  "feels_like": 7.3,
-  "pressure": 1020,
-  "weather_main": "Rain",
-  "weather_description": "light rain",
-  "weather_icon": "10n",
-  "rain_1h_mm": 0.17,
+  "feels_like": 6.98,
+  "pressure": 1021,
+  "weather_main": "Clouds",
+  "weather_description": "broken clouds",
+  "weather_icon": "04n",
+  "rain_1h_mm": 0,
   "snow_1h_mm": 0
 }
