@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-11 02:39:08",
+  "time": "2026-12-11 02:58:45",
   "temp": 11.06,
   "temp_max": 11.77,
   "temp_min": 10.14,
-  "humidity": 86,
-  "feels_like": 10.47,
+  "humidity": 85,
+  "feels_like": 10.44,
   "pressure": 1017,
   "weather_main": "Clouds",
   "weather_description": "broken clouds",
