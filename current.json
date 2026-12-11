@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11 19:33:29",
+  "time": "2026-12-11 20:07:28",
   "temp": 11.48,
   "temp_max": 11.98,
   "temp_min": 10.05,
@@ -7,8 +7,8 @@
   "feels_like": 10.88,
   "pressure": 1022,
   "weather_main": "Rain",
-  "weather_description": "light rain",
+  "weather_description": "moderate rain",
   "weather_icon": "10n",
-  "rain_1h_mm": 0.37,
+  "rain_1h_mm": 2.18,
   "snow_1h_mm": 0
 }
