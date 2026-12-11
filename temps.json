@@ -2,7 +2,7 @@
   {
     "time": "2026-12-12 00:00:00",
     "temp": 11.48,
-    "temp_max": 11.59,
+    "temp_max": 11.69,
     "temp_min": 11.48,
     "humidity": 84,
     "feels_like": 10.88,
@@ -11,11 +11,11 @@
   },
   {
     "time": "2026-12-12 03:00:00",
-    "temp": 12.54,
-    "temp_max": 14.67,
-    "temp_min": 12.54,
+    "temp": 12.55,
+    "temp_max": 14.7,
+    "temp_min": 12.55,
     "humidity": 82,
-    "feels_like": 11.99,
+    "feels_like": 12,
     "pressure": 1023,
     "rain_mm": 0
   },
