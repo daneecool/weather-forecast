@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-11 09:00:00",
-    "temp": 11.78,
-    "temp_max": 11.78,
-    "temp_min": 10.74,
-    "humidity": 72,
-    "feels_like": 10.89,
+    "temp": 12.46,
+    "temp_max": 12.77,
+    "temp_min": 12.46,
+    "humidity": 75,
+    "feels_like": 11.72,
     "pressure": 1018,
     "weather_main": "Clouds",
     "weather_description": "broken clouds",
