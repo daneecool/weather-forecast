@@ -1,12 +1,12 @@
 [
   {
     "time": "2026-12-12 21:00:00",
-    "temp": 9.26,
-    "temp_max": 9.26,
-    "temp_min": 9.06,
-    "humidity": 74,
-    "feels_like": 6.72,
-    "pressure": 1029,
+    "temp": 8.93,
+    "temp_max": 8.93,
+    "temp_min": 8.88,
+    "humidity": 77,
+    "feels_like": 6.31,
+    "pressure": 1028,
     "weather_main": "Clouds",
     "weather_description": "scattered clouds",
     "weather_icon": "03n",
