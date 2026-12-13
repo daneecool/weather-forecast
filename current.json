@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-13 12:08:36",
+  "time": "2026-12-13 12:40:29",
   "temp": 9.02,
   "temp_max": 9.58,
-  "temp_min": 8.38,
+  "temp_min": 8.65,
   "humidity": 88,
-  "feels_like": 5.94,
+  "feels_like": 6.12,
   "pressure": 1024,
   "weather_main": "Rain",
   "weather_description": "heavy intensity rain",
