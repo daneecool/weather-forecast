@@ -1,47 +1,47 @@
 [
   {
-    "time": "2026-12-14 06:00:00",
-    "wind_speed": 20.16,
-    "wind_gust": 30.71,
-    "pressure": 1005,
+    "time": "2026-12-14 09:00:00",
+    "wind_speed": 24.8,
+    "wind_gust": 34.42,
+    "pressure": 1001,
     "lat": 35.0,
     "lon": 150.0,
     "region": "Pacific Ocean",
     "in_japan": true,
-    "temp": 19.55,
+    "temp": 21.22,
     "humidity": 87,
     "weather_main": "Rain",
     "weather_description": "moderate rain",
-    "rain_mm": 8.19
-  },
-  {
-    "time": "2026-12-14 09:00:00",
-    "wind_speed": 26.93,
-    "wind_gust": 37.8,
-    "pressure": 1000,
-    "lat": 35.0,
-    "lon": 150.0,
-    "region": "Pacific Ocean",
-    "in_japan": true,
-    "temp": 21.74,
-    "humidity": 84,
-    "weather_main": "Rain",
-    "weather_description": "moderate rain",
-    "rain_mm": 5.56
+    "rain_mm": 4.31
   },
   {
     "time": "2026-12-18 03:00:00",
-    "wind_speed": 19.66,
-    "wind_gust": 26.8,
+    "wind_speed": 18.67,
+    "wind_gust": 24.4,
+    "pressure": 1015,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 12.68,
+    "humidity": 86,
+    "weather_main": "Rain",
+    "weather_description": "light rain",
+    "rain_mm": 1
+  },
+  {
+    "time": "2026-12-18 06:00:00",
+    "wind_speed": 19.55,
+    "wind_gust": 27.41,
     "pressure": 1011,
     "lat": 40.0,
     "lon": 155.0,
     "region": "Pacific Ocean",
     "in_japan": false,
-    "temp": 12.96,
-    "humidity": 89,
+    "temp": 13.9,
+    "humidity": 88,
     "weather_main": "Rain",
     "weather_description": "light rain",
-    "rain_mm": 1.88
+    "rain_mm": 0.75
   }
 ]
