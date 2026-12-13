@@ -2,7 +2,7 @@
   {
     "time": "2026-12-14 00:00:00",
     "temp": 8.42,
-    "temp_max": 8.99,
+    "temp_max": 8.55,
     "temp_min": 8.42,
     "humidity": 92,
     "feels_like": 4.11,
@@ -11,11 +11,11 @@
   },
   {
     "time": "2026-12-14 03:00:00",
-    "temp": 8.73,
-    "temp_max": 9.36,
-    "temp_min": 8.73,
+    "temp": 8.71,
+    "temp_max": 9.28,
+    "temp_min": 8.71,
     "humidity": 90,
-    "feels_like": 4.54,
+    "feels_like": 4.51,
     "pressure": 1014,
     "rain_mm": 4.46
   },
