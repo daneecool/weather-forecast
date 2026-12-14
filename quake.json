@@ -1,30 +1,44 @@
 {
-  "EventID": "20261214015359",
-  "Serial": 8,
-  "AnnouncedTime": "2026/12/14 01:54:52",
-  "OriginTime": "2026/12/14 01:53:51",
-  "Hypocenter": "岩手県沿岸北部",
-  "Latitude": 39.4,
-  "Longitude": 142.0,
-  "Magunitude": 4.2,
-  "Depth": 60,
+  "EventID": "20261214102215",
+  "Serial": 4,
+  "AnnouncedTime": "2026/12/14 10:22:58",
+  "OriginTime": "2026/12/14 10:22:10",
+  "Hypocenter": "日向灘",
+  "Latitude": 32.5,
+  "Longitude": 132.3,
+  "Magunitude": 4.0,
+  "Depth": 20,
   "MaxIntensity": "2",
-  "isSea": false,
+  "isSea": true,
   "isTraining": false,
   "isAssumption": false,
   "isWarn": false,
   "isFinal": true,
   "isCancel": false,
-  "OriginalText": "37 04 00 261214015452 C11 261214015351 ND20261214015359 NCN908 JD////////////// JN/// 210 N394 E1420 060 42 02 RK44559 RT00/// RC00/// 9999=",
+  "OriginalText": "37 03 00 261214102258 C11 261214102210 ND20261214102215 NCN904 JD////////////// JN/// 791 N325 E1323 020 40 02 RK442/9 RT10/// RC00/// 9999=",
   "Pond": "0",
   "Epicenter": "IPF 法（5 点以上）",
   "DepthAccuracy": "IPF 法（5 点以上）",
-  "MagnitudeAccuracy": "全点全相",
+  "MagnitudeAccuracy": "速度マグニチュード",
   "String": "ほとんど変化なし",
   "Reason": "変化なし",
   "WarnArea": [],
   "RecentList": {
     "No1": {
+      "Title": "震源・震度情報",
+      "EventID": "20261214102215",
+      "time": "2026/12/14 10:22",
+      "time_full": "2026/12/14 10:22:00",
+      "location": "日向灘",
+      "magnitude": "3.9",
+      "max_lpgm": "",
+      "depth": "20km",
+      "latitude": "32.5",
+      "longitude": "132.3",
+      "info": "この地震による津波の心配はありません。",
+      "intensity": "1"
+    },
+    "No2": {
       "Title": "震源・震度情報",
       "EventID": "20261214064446",
       "time": "2026/12/14 06:44",
@@ -38,7 +52,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No2": {
+    "No3": {
       "Title": "震源・震度情報",
       "EventID": "20261214015359",
       "time": "2026/12/14 01:53",
@@ -52,7 +66,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "3"
     },
-    "No3": {
+    "No4": {
       "Title": "震源・震度情報",
       "EventID": "20261214011353",
       "time": "2026/12/14 01:13",
@@ -66,7 +80,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No4": {
+    "No5": {
       "Title": "震源・震度情報",
       "EventID": "20261213171412",
       "time": "2026/12/13 17:14",
@@ -80,7 +94,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No5": {
+    "No6": {
       "Title": "震源・震度情報",
       "EventID": "20261213164624",
       "time": "2026/12/13 16:46",
@@ -94,7 +108,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No6": {
+    "No7": {
       "Title": "震源・震度情報",
       "EventID": "20261213084833",
       "time": "2026/12/13 08:48",
@@ -108,7 +122,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No7": {
+    "No8": {
       "Title": "震源・震度情報",
       "EventID": "20261213070943",
       "time": "2026/12/13 07:09",
@@ -122,7 +136,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No8": {
+    "No9": {
       "Title": "震源・震度情報",
       "EventID": "20261213015755",
       "time": "2026/12/13 01:57",
@@ -136,7 +150,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No9": {
+    "No10": {
       "Title": "震源・震度情報",
       "EventID": "20261213012900",
       "time": "2026/12/13 01:28",
@@ -147,20 +161,6 @@
       "depth": "50km",
       "latitude": "36.4",
       "longitude": "141.0",
-      "info": "この地震による津波の心配はありません。",
-      "intensity": "1"
-    },
-    "No10": {
-      "Title": "震源・震度情報",
-      "EventID": "20261213001351",
-      "time": "2026/12/13 00:13",
-      "time_full": "2026/12/13 00:13:00",
-      "location": "熊本県天草・芦北地方",
-      "magnitude": "1.7",
-      "max_lpgm": "",
-      "depth": "10km",
-      "latitude": "32.2",
-      "longitude": "130.4",
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     }
