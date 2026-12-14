@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-14 18:00:00",
-    "temp": 8.57,
-    "temp_max": 8.57,
-    "temp_min": 8.27,
+    "temp": 8.55,
+    "temp_max": 8.55,
+    "temp_min": 8.21,
     "humidity": 84,
-    "feels_like": 4.97,
+    "feels_like": 4.95,
     "pressure": 1020,
     "weather_main": "Rain",
     "weather_description": "light rain",
