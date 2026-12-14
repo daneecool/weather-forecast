@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-14 13:06:32",
+  "time": "2026-12-14 13:37:13",
   "temp": 8.87,
   "temp_max": 9.54,
   "temp_min": 7.83,
@@ -9,6 +9,6 @@
   "weather_main": "Rain",
   "weather_description": "moderate rain",
   "weather_icon": "10n",
-  "rain_1h_mm": 3.58,
+  "rain_1h_mm": 2.54,
   "snow_1h_mm": 0
 }
