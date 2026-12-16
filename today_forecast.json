@@ -5,12 +5,12 @@
     "temp_max": 8.58,
     "temp_min": 8.31,
     "humidity": 72,
-    "feels_like": 5.3,
+    "feels_like": 5.27,
     "pressure": 1023,
     "weather_main": "Rain",
     "weather_description": "light rain",
     "weather_icon": "10n",
-    "rain_mm": 0.23,
+    "rain_mm": 0.33,
     "snow_mm": 0
   }
 ]
