@@ -1,30 +1,44 @@
 {
-  "EventID": "20261216100202",
-  "Serial": 10,
-  "AnnouncedTime": "2026/12/16 10:03:45",
-  "OriginTime": "2026/12/16 10:00:46",
-  "Hypocenter": "小笠原諸島西方沖",
-  "Latitude": 27.5,
-  "Longitude": 139.3,
-  "Magunitude": 6.8,
-  "Depth": 580,
-  "MaxIntensity": "不明",
-  "isSea": true,
+  "EventID": "20261216133408",
+  "Serial": 4,
+  "AnnouncedTime": "2026/12/16 13:34:44",
+  "OriginTime": "2026/12/16 13:34:04",
+  "Hypocenter": "熊本県熊本地方",
+  "Latitude": 32.5,
+  "Longitude": 130.6,
+  "Magunitude": 3.3,
+  "Depth": 10,
+  "MaxIntensity": "3",
+  "isSea": false,
   "isTraining": false,
   "isAssumption": false,
   "isWarn": false,
   "isFinal": true,
   "isCancel": false,
-  "OriginalText": "37 03 00 261216100345 C11 261216100046 ND20261216100202 NCN910 JD////////////// JN/// 916 N275 E1393 580 68 // RK44529 RT10/// RC///// 9999=",
+  "OriginalText": "37 03 00 261216133444 C11 261216133404 ND20261216133408 NCN904 JD////////////// JN/// 741 N325 E1306 010 33 03 RK442/9 RT00/// RC00/// 9999=",
   "Pond": "0",
   "Epicenter": "IPF 法（5 点以上）",
   "DepthAccuracy": "IPF 法（5 点以上）",
-  "MagnitudeAccuracy": "全点全相",
-  "String": "不明、未設定時、キャンセル時",
-  "Reason": "不明、未設定時、キャンセル時",
+  "MagnitudeAccuracy": "速度マグニチュード",
+  "String": "ほとんど変化なし",
+  "Reason": "変化なし",
   "WarnArea": [],
   "RecentList": {
     "No1": {
+      "Title": "震源・震度情報",
+      "EventID": "20261216133408",
+      "time": "2026/12/16 13:34",
+      "time_full": "2026/12/16 13:34:00",
+      "location": "熊本県熊本地方",
+      "magnitude": "3.6",
+      "max_lpgm": "",
+      "depth": "10km",
+      "latitude": "32.5",
+      "longitude": "130.6",
+      "info": "この地震による津波の心配はありません。",
+      "intensity": "2"
+    },
+    "No2": {
       "Title": "震源・震度情報",
       "EventID": "20261216110435",
       "time": "2026/12/16 11:04",
@@ -38,7 +52,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No2": {
+    "No3": {
       "Title": "震源・震度情報",
       "EventID": "20261216104742",
       "time": "2026/12/16 10:47",
@@ -52,7 +66,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No3": {
+    "No4": {
       "Title": "震源・震度情報",
       "EventID": "20261216100202",
       "time": "2026/12/16 10:00",
@@ -66,7 +80,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No4": {
+    "No5": {
       "Title": "震源・震度情報",
       "EventID": "20261216032638",
       "time": "2026/12/16 03:26",
@@ -80,7 +94,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No5": {
+    "No6": {
       "Title": "震源・震度情報",
       "EventID": "20261215184033",
       "time": "2026/12/15 18:40",
@@ -94,7 +108,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No6": {
+    "No7": {
       "Title": "震源・震度情報",
       "EventID": "20261215112024",
       "time": "2026/12/15 11:19",
@@ -108,7 +122,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No7": {
+    "No8": {
       "Title": "震源・震度情報",
       "EventID": "20261215111535",
       "time": "2026/12/15 11:15",
@@ -122,7 +136,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No8": {
+    "No9": {
       "Title": "震源・震度情報",
       "EventID": "20261214185835",
       "time": "2026/12/14 18:58",
@@ -136,7 +150,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No9": {
+    "No10": {
       "Title": "震源・震度情報",
       "EventID": "20261214175649",
       "time": "2026/12/14 17:56",
@@ -147,20 +161,6 @@
       "depth": "50km",
       "latitude": "33.3",
       "longitude": "140.8",
-      "info": "この地震による津波の心配はありません。",
-      "intensity": "1"
-    },
-    "No10": {
-      "Title": "震源・震度情報",
-      "EventID": "20261214160214",
-      "time": "2026/12/14 16:01",
-      "time_full": "2026/12/14 16:01:00",
-      "location": "奄美大島北西沖",
-      "magnitude": "4.2",
-      "max_lpgm": "",
-      "depth": "130km",
-      "latitude": "28.4",
-      "longitude": "128.1",
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     }
