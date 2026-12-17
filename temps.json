@@ -1,21 +1,21 @@
 [
   {
     "time": "2026-12-17 06:00:00",
-    "temp": 7.77,
-    "temp_max": 7.78,
-    "temp_min": 7.77,
+    "temp": 7.79,
+    "temp_max": 7.85,
+    "temp_min": 7.79,
     "humidity": 92,
-    "feels_like": 4.57,
+    "feels_like": 4.59,
     "pressure": 1013,
     "rain_mm": 6.8
   },
   {
     "time": "2026-12-17 09:00:00",
-    "temp": 7.98,
-    "temp_max": 8.4,
-    "temp_min": 7.98,
+    "temp": 8,
+    "temp_max": 8.42,
+    "temp_min": 8,
     "humidity": 89,
-    "feels_like": 7.98,
+    "feels_like": 8,
     "pressure": 1013,
     "rain_mm": 0
   },
