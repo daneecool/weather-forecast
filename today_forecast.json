@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-17 03:00:00",
-    "temp": 6.99,
+    "temp": 7,
     "temp_max": 7.06,
-    "temp_min": 6.99,
+    "temp_min": 7,
     "humidity": 92,
-    "feels_like": 3.11,
+    "feels_like": 3.12,
     "pressure": 1016,
     "weather_main": "Rain",
     "weather_description": "moderate rain",
@@ -16,7 +16,7 @@
   {
     "time": "2026-12-17 06:00:00",
     "temp": 7.29,
-    "temp_max": 7.89,
+    "temp_max": 7.86,
     "temp_min": 7.29,
     "humidity": 90,
     "feels_like": 3.96,
