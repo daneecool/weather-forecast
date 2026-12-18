@@ -1,16 +1,1 @@
-[
-  {
-    "time": "2026-12-18 21:00:00",
-    "temp": 10.81,
-    "temp_max": 10.81,
-    "temp_min": 8.92,
-    "humidity": 61,
-    "feels_like": 9.54,
-    "pressure": 1022,
-    "weather_main": "Clouds",
-    "weather_description": "broken clouds",
-    "weather_icon": "04n",
-    "rain_mm": 0,
-    "snow_mm": 0
-  }
-]
+[]
