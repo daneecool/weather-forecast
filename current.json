@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-18 07:01:38",
-  "temp": 15.88,
-  "temp_max": 17.32,
-  "temp_min": 14.98,
-  "humidity": 52,
-  "feels_like": 14.88,
-  "pressure": 1016,
+  "time": "2026-12-18 07:35:22",
+  "temp": 14.9,
+  "temp_max": 16.21,
+  "temp_min": 13.88,
+  "humidity": 55,
+  "feels_like": 13.88,
+  "pressure": 1018,
   "weather_main": "Clouds",
   "weather_description": "broken clouds",
-  "weather_icon": "04d",
+  "weather_icon": "04n",
   "rain_1h_mm": 0,
   "snow_1h_mm": 0
 }
