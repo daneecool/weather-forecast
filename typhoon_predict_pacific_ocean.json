@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "time": "2026-12-24 15:00:00",
+    "wind_speed": 20.09,
+    "wind_gust": 26.91,
+    "pressure": 998,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 12.29,
+    "humidity": 92,
+    "weather_main": "Rain",
+    "weather_description": "moderate rain",
+    "rain_mm": 7.69
+  }
+]
