@@ -38,8 +38,8 @@
     "lon": 155.0,
     "region": "Pacific Ocean",
     "in_japan": false,
-    "temp": 9.15,
-    "humidity": 63,
+    "temp": 9.13,
+    "humidity": 64,
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.44

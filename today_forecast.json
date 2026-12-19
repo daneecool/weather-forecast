@@ -1,12 +1,12 @@
 [
   {
     "time": "2026-12-19 21:00:00",
-    "temp": 9.26,
-    "temp_max": 9.26,
-    "temp_min": 8.46,
-    "humidity": 79,
-    "feels_like": 5.61,
-    "pressure": 1019,
+    "temp": 9.66,
+    "temp_max": 9.66,
+    "temp_min": 8.43,
+    "humidity": 78,
+    "feels_like": 6.13,
+    "pressure": 1020,
     "weather_main": "Rain",
     "weather_description": "light rain",
     "weather_icon": "10n",
