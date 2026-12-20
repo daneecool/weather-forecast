@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-20 15:33:15",
-  "temp": 2.34,
-  "temp_max": 2.98,
-  "temp_min": 1.43,
+  "time": "2026-12-20 16:08:13",
+  "temp": 2.19,
+  "temp_max": 3.36,
+  "temp_min": 1.16,
   "humidity": 92,
-  "feels_like": -3.71,
+  "feels_like": -3.56,
   "pressure": 1020,
   "weather_main": "Snow",
   "weather_description": "snow",
   "weather_icon": "13n",
   "rain_1h_mm": 0,
-  "snow_1h_mm": 4.86
+  "snow_1h_mm": 1.28
 }
