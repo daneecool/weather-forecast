@@ -1,22 +1,22 @@
 [
   {
     "time": "2026-12-21 12:00:00",
-    "temp": 5.34,
-    "temp_max": 5.62,
-    "temp_min": 5.34,
+    "temp": 5.25,
+    "temp_max": 5.36,
+    "temp_min": 5.25,
     "humidity": 74,
-    "feels_like": 1.28,
+    "feels_like": 1.17,
     "pressure": 1024,
     "rain_mm": 0.14
   },
   {
     "time": "2026-12-21 15:00:00",
-    "temp": 5.84,
-    "temp_max": 6.16,
-    "temp_min": 5.84,
-    "humidity": 65,
-    "feels_like": 2.05,
-    "pressure": 1026,
+    "temp": 5.67,
+    "temp_max": 5.9,
+    "temp_min": 5.67,
+    "humidity": 67,
+    "feels_like": 1.83,
+    "pressure": 1025,
     "rain_mm": 0
   },
   {
