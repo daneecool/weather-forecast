@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-21 14:05:34",
+  "time": "2026-12-21 14:33:42",
   "temp": 4.99,
   "temp_max": 4.99,
   "temp_min": 3.58,
   "humidity": 70,
-  "feels_like": 0.81,
+  "feels_like": 1.03,
   "pressure": 1026,
   "weather_main": "Clouds",
   "weather_description": "few clouds",
