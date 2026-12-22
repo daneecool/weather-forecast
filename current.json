@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-22 20:31:49",
+  "time": "2026-12-22 21:05:07",
   "temp": 3.98,
   "temp_max": 3.98,
-  "temp_min": 3.58,
-  "humidity": 81,
+  "temp_min": 3.98,
+  "humidity": 75,
   "feels_like": 1.63,
   "pressure": 1029,
   "weather_main": "Clouds",
