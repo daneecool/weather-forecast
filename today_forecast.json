@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-22 21:00:00",
-    "temp": 4.55,
-    "temp_max": 4.55,
+    "temp": 5.03,
+    "temp_max": 5.03,
     "temp_min": 3.56,
-    "humidity": 76,
-    "feels_like": 1.58,
+    "humidity": 67,
+    "feels_like": 2.16,
     "pressure": 1030,
     "weather_main": "Clouds",
     "weather_description": "scattered clouds",
