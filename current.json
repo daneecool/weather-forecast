@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-22 09:33:14",
-  "temp": 9.06,
-  "temp_max": 9.99,
-  "temp_min": 7.54,
-  "humidity": 67,
-  "feels_like": 7.05,
+  "time": "2026-12-22 09:56:35",
+  "temp": 8.24,
+  "temp_max": 9.01,
+  "temp_min": 7.02,
+  "humidity": 72,
+  "feels_like": 6.05,
   "pressure": 1030,
   "weather_main": "Clouds",
-  "weather_description": "scattered clouds",
-  "weather_icon": "03n",
+  "weather_description": "broken clouds",
+  "weather_icon": "04n",
   "rain_1h_mm": 0,
   "snow_1h_mm": 0
 }
