@@ -1,12 +1,12 @@
 [
   {
     "time": "2026-12-23 21:00:00",
-    "temp": 6.65,
-    "temp_max": 6.65,
-    "temp_min": 5.58,
-    "humidity": 88,
-    "feels_like": 2.87,
-    "pressure": 1019,
+    "temp": 7.19,
+    "temp_max": 7.19,
+    "temp_min": 5.55,
+    "humidity": 92,
+    "feels_like": 3.56,
+    "pressure": 1017,
     "weather_main": "Rain",
     "weather_description": "moderate rain",
     "weather_icon": "10n",
