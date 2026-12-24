@@ -60,21 +60,6 @@
     "rain_mm": 3.31
   },
   {
-    "time": "2026-12-24 12:00:00",
-    "wind_speed": 21.43,
-    "wind_gust": 26.92,
-    "pressure": 1001,
-    "lat": 40.0,
-    "lon": 155.0,
-    "region": "Pacific Ocean",
-    "in_japan": false,
-    "temp": 9.68,
-    "humidity": 86,
-    "weather_main": "Rain",
-    "weather_description": "heavy intensity rain",
-    "rain_mm": 13.38
-  },
-  {
     "time": "2026-12-24 15:00:00",
     "wind_speed": 19.94,
     "wind_gust": 24.83,
