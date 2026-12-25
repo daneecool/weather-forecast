@@ -1,30 +1,16 @@
 [
   {
-    "time": "2026-12-25 18:00:00",
-    "temp": 7.04,
-    "temp_max": 7.04,
-    "temp_min": 6.16,
-    "humidity": 92,
-    "feels_like": 4.41,
-    "pressure": 998,
-    "weather_main": "Clouds",
-    "weather_description": "broken clouds",
-    "weather_icon": "04n",
-    "rain_mm": 0,
-    "snow_mm": 0
-  },
-  {
     "time": "2026-12-25 21:00:00",
-    "temp": 6.16,
-    "temp_max": 6.16,
-    "temp_min": 4.39,
-    "humidity": 78,
-    "feels_like": 0.65,
+    "temp": 6.33,
+    "temp_max": 6.33,
+    "temp_min": 4.49,
+    "humidity": 76,
+    "feels_like": 0.62,
     "pressure": 1000,
     "weather_main": "Rain",
     "weather_description": "light rain",
     "weather_icon": "10n",
-    "rain_mm": 0.17,
+    "rain_mm": 0.26,
     "snow_mm": 0
   }
 ]
