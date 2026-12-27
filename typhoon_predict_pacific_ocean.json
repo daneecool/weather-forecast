@@ -15,6 +15,21 @@
     "rain_mm": 0.5
   },
   {
+    "time": "2027-01-01 03:00:00",
+    "wind_speed": 20.66,
+    "wind_gust": 26.2,
+    "pressure": 1002,
+    "lat": 35.0,
+    "lon": 150.0,
+    "region": "Pacific Ocean",
+    "in_japan": true,
+    "temp": 18.23,
+    "humidity": 87,
+    "weather_main": "Rain",
+    "weather_description": "light rain",
+    "rain_mm": 1.88
+  },
+  {
     "time": "2027-01-01 00:00:00",
     "wind_speed": 19.25,
     "wind_gust": 25.91,
@@ -28,5 +43,20 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.25
+  },
+  {
+    "time": "2027-01-01 03:00:00",
+    "wind_speed": 22.06,
+    "wind_gust": 29.6,
+    "pressure": 1004,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 13.49,
+    "humidity": 74,
+    "weather_main": "Clouds",
+    "weather_description": "overcast clouds",
+    "rain_mm": 0
   }
 ]
