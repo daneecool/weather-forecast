@@ -1,11 +1,11 @@
 [
   {
     "time": "2026-12-27 18:00:00",
-    "temp": 3.15,
-    "temp_max": 3.5,
-    "temp_min": 3.15,
+    "temp": 3.11,
+    "temp_max": 3.36,
+    "temp_min": 3.11,
     "humidity": 63,
-    "feels_like": -0.8,
+    "feels_like": -0.85,
     "pressure": 1017,
     "rain_mm": 0
   },
