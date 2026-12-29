@@ -568,5 +568,20 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.88
+  },
+  {
+    "time": "2027-01-03 15:00:00",
+    "wind_speed": 19.19,
+    "wind_gust": 20.31,
+    "pressure": 1004,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 4.78,
+    "humidity": 64,
+    "weather_main": "Snow",
+    "weather_description": "light snow",
+    "rain_mm": 0
   }
 ]
