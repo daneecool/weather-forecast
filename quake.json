@@ -1,55 +1,44 @@
 {
-  "EventID": "20261230111411",
-  "Serial": 9,
-  "AnnouncedTime": "2026/12/30 11:15:02",
-  "OriginTime": "2026/12/30 11:14:08",
-  "Hypocenter": "青森県津軽北部",
-  "Latitude": 40.7,
-  "Longitude": 140.8,
-  "Magunitude": 5.1,
-  "Depth": 10,
-  "MaxIntensity": "4",
+  "EventID": "20261230144402",
+  "Serial": 3,
+  "AnnouncedTime": "2026/12/30 14:44:44",
+  "OriginTime": "2026/12/30 14:43:48",
+  "Hypocenter": "茨城県北部",
+  "Latitude": 36.5,
+  "Longitude": 140.6,
+  "Magunitude": 3.6,
+  "Depth": 100,
+  "MaxIntensity": "2",
   "isSea": false,
   "isTraining": false,
   "isAssumption": false,
   "isWarn": false,
   "isFinal": true,
   "isCancel": false,
-  "OriginalText": "37 03 00 261230111502 C11 261230111408 ND20261230111411 NCN909 JD////////////// JN/// 200 N407 E1408 010 51 04 RK44559 RT00/// RC00/// EBI 200 S0404 ////// 01 201 S0404 ////// 01 202 S0404 ////// 01 9999=",
+  "OriginalText": "37 03 00 261230144444 C11 261230144348 ND20261230144402 NCN903 JD////////////// JN/// 300 N365 E1406 100 36 02 RK442/9 RT00/// RC00/// 9999=",
   "Pond": "0",
   "Epicenter": "IPF 法（5 点以上）",
   "DepthAccuracy": "IPF 法（5 点以上）",
-  "MagnitudeAccuracy": "全点全相",
+  "MagnitudeAccuracy": "速度マグニチュード",
   "String": "ほとんど変化なし",
   "Reason": "変化なし",
-  "WarnArea": [
-    {
-      "Chiiki": "青森県津軽北部",
-      "Shindo1": "4",
-      "Shindo2": "4",
-      "Time": "//////",
-      "Type": "予報",
-      "Arrive": "既に到達と予測"
-    },
-    {
-      "Chiiki": "青森県津軽南部",
-      "Shindo1": "4",
-      "Shindo2": "4",
-      "Time": "//////",
-      "Type": "予報",
-      "Arrive": "既に到達と予測"
-    },
-    {
-      "Chiiki": "青森県三八上北",
-      "Shindo1": "4",
-      "Shindo2": "4",
-      "Time": "//////",
-      "Type": "予報",
-      "Arrive": "既に到達と予測"
-    }
-  ],
+  "WarnArea": [],
   "RecentList": {
     "No1": {
+      "Title": "震源・震度情報",
+      "EventID": "20261230144402",
+      "time": "2026/12/30 14:43",
+      "time_full": "2026/12/30 14:43:00",
+      "location": "茨城県北部",
+      "magnitude": "3.4",
+      "max_lpgm": "",
+      "depth": "90km",
+      "latitude": "36.5",
+      "longitude": "140.6",
+      "info": "この地震による津波の心配はありません。",
+      "intensity": "1"
+    },
+    "No2": {
       "Title": "震源・震度情報",
       "EventID": "20261230125502",
       "time": "2026/12/30 12:54",
@@ -63,7 +52,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No2": {
+    "No3": {
       "Title": "震源・震度情報",
       "EventID": "20261230111411",
       "time": "2026/12/30 11:14",
@@ -77,7 +66,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "4"
     },
-    "No3": {
+    "No4": {
       "Title": "震源・震度情報",
       "EventID": "20261230005225",
       "time": "2026/12/30 00:52",
@@ -91,7 +80,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "2"
     },
-    "No4": {
+    "No5": {
       "Title": "震源・震度情報",
       "EventID": "20261230000018",
       "time": "2026/12/30 00:00",
@@ -105,7 +94,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No5": {
+    "No6": {
       "Title": "震源・震度情報",
       "EventID": "20261229174338",
       "time": "2026/12/29 17:43",
@@ -119,7 +108,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No6": {
+    "No7": {
       "Title": "震源・震度情報",
       "EventID": "20261229163042",
       "time": "2026/12/29 16:30",
@@ -133,7 +122,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No7": {
+    "No8": {
       "Title": "震源・震度情報",
       "EventID": "20261229060325",
       "time": "2026/12/29 06:03",
@@ -147,7 +136,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No8": {
+    "No9": {
       "Title": "震源・震度情報",
       "EventID": "20261228173635",
       "time": "2026/12/28 17:36",
@@ -161,7 +150,7 @@
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     },
-    "No9": {
+    "No10": {
       "Title": "震源・震度情報",
       "EventID": "20261228153504",
       "time": "2026/12/28 15:35",
@@ -172,20 +161,6 @@
       "depth": "0km",
       "latitude": "32.5",
       "longitude": "130.6",
-      "info": "この地震による津波の心配はありません。",
-      "intensity": "1"
-    },
-    "No10": {
-      "Title": "震源・震度情報",
-      "EventID": "20261228134522",
-      "time": "2026/12/28 13:45",
-      "time_full": "2026/12/28 13:45:00",
-      "location": "埼玉県北部",
-      "magnitude": "3.3",
-      "max_lpgm": "",
-      "depth": "70km",
-      "latitude": "36.0",
-      "longitude": "139.4",
       "info": "この地震による津波の心配はありません。",
       "intensity": "1"
     }
