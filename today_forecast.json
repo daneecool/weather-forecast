@@ -1,12 +1,12 @@
 [
   {
     "time": "2026-12-30 21:00:00",
-    "temp": 5.1,
-    "temp_max": 5.1,
-    "temp_min": 4.35,
-    "humidity": 66,
-    "feels_like": 1.8,
-    "pressure": 1022,
+    "temp": 4.96,
+    "temp_max": 4.96,
+    "temp_min": 4.26,
+    "humidity": 64,
+    "feels_like": 1.63,
+    "pressure": 1021,
     "weather_main": "Clouds",
     "weather_description": "broken clouds",
     "weather_icon": "04n",
