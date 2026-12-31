@@ -1,16 +1,1 @@
-[
-  {
-    "time": "2026-12-31 21:00:00",
-    "temp": 6.59,
-    "temp_max": 6.59,
-    "temp_min": 6.01,
-    "humidity": 80,
-    "feels_like": 6.59,
-    "pressure": 992,
-    "weather_main": "Clear",
-    "weather_description": "clear sky",
-    "weather_icon": "01n",
-    "rain_mm": 0,
-    "snow_mm": 0
-  }
-]
+[]
