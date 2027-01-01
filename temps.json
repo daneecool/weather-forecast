@@ -1,21 +1,21 @@
 [
   {
     "time": "2027-01-02 00:00:00",
-    "temp": 2.74,
-    "temp_max": 3.58,
-    "temp_min": 2.74,
-    "humidity": 55,
-    "feels_like": -2.28,
+    "temp": 3.14,
+    "temp_max": 3.46,
+    "temp_min": 3.14,
+    "humidity": 47,
+    "feels_like": -1.77,
     "pressure": 1006,
     "rain_mm": 0
   },
   {
     "time": "2027-01-02 03:00:00",
-    "temp": 6.26,
+    "temp": 6.48,
     "temp_max": 8.23,
-    "temp_min": 6.26,
-    "humidity": 37,
-    "feels_like": 2.68,
+    "temp_min": 6.48,
+    "humidity": 33,
+    "feels_like": 2.96,
     "pressure": 1006,
     "rain_mm": 0
   },
