@@ -1,12 +1,12 @@
 [
   {
     "time": "2027-01-01 21:00:00",
-    "temp": 1.57,
-    "temp_max": 2.58,
-    "temp_min": 1.57,
-    "humidity": 51,
-    "feels_like": -1.77,
-    "pressure": 1008,
+    "temp": 1.82,
+    "temp_max": 1.91,
+    "temp_min": 1.82,
+    "humidity": 54,
+    "feels_like": -1.47,
+    "pressure": 1007,
     "weather_main": "Clouds",
     "weather_description": "few clouds",
     "weather_icon": "02n",
