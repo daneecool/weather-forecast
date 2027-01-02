@@ -1,11 +1,11 @@
 [
   {
     "time": "2027-01-02 21:00:00",
-    "temp": 2.99,
-    "temp_max": 2.99,
+    "temp": 3.68,
+    "temp_max": 3.68,
     "temp_min": 0.12,
-    "humidity": 57,
-    "feels_like": 0.08,
+    "humidity": 54,
+    "feels_like": 0.9,
     "pressure": 1012,
     "weather_main": "Clear",
     "weather_description": "clear sky",
