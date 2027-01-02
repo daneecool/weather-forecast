@@ -1,20 +1,5 @@
 [
   {
-    "time": "2027-01-02 18:00:00",
-    "wind_speed": 20.5,
-    "wind_gust": 24,
-    "pressure": 1005,
-    "lat": 35.0,
-    "lon": 150.0,
-    "region": "Pacific Ocean",
-    "in_japan": true,
-    "temp": 14.2,
-    "humidity": 63,
-    "weather_main": "Rain",
-    "weather_description": "light rain",
-    "rain_mm": 0.75
-  },
-  {
     "time": "2027-01-02 21:00:00",
     "wind_speed": 22.32,
     "wind_gust": 25.91,
@@ -43,21 +28,6 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 1.63
-  },
-  {
-    "time": "2027-01-02 18:00:00",
-    "wind_speed": 23.45,
-    "wind_gust": 28.7,
-    "pressure": 994,
-    "lat": 40.0,
-    "lon": 155.0,
-    "region": "Pacific Ocean",
-    "in_japan": false,
-    "temp": 7.1,
-    "humidity": 65,
-    "weather_main": "Rain",
-    "weather_description": "light rain",
-    "rain_mm": 0.38
   },
   {
     "time": "2027-01-02 21:00:00",
@@ -238,5 +208,20 @@
     "weather_main": "Rain",
     "weather_description": "light rain",
     "rain_mm": 0.44
+  },
+  {
+    "time": "2027-01-07 18:00:00",
+    "wind_speed": 20.41,
+    "wind_gust": 20,
+    "pressure": 1002,
+    "lat": 40.0,
+    "lon": 155.0,
+    "region": "Pacific Ocean",
+    "in_japan": false,
+    "temp": 5.92,
+    "humidity": 80,
+    "weather_main": "Rain",
+    "weather_description": "light rain",
+    "rain_mm": 0.19
   }
 ]
